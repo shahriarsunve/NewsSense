@@ -1,3 +1,9 @@
 pydantic
 logfire
 langchain
+langchain-community
+langchain-huggingface
+langchain-ollam
+faiss-cpu
+duckduckgo_search
+sentence-transformers
